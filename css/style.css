@@ -189,6 +189,16 @@ a{
 	height: 4em;
 	width: 4em;
 }
+.logo img{
+	max-width: 100%;
+	object-fit: contain;
+}
+/* Grow the card to contain the floated logo */
+.project::after{
+	content: "";
+	display: block;
+	clear: both;
+}
 
 .filler {
   flex-grow: 1;        /* take up leftover space */

@@ -349,6 +349,88 @@ $(function(){
     </div>
 
         
+            
+
+    <div class="publication">
+        <div class="project_item">
+            <div class="info" style="display: flex;">
+            <span class="title">LATEC: Learned Axial TEnsor Compression for High-Dimensional Scientific Data </span>
+            <span style="width:2em;"></span>
+
+            <a href="https://arxiv.org/abs/2611.32651">
+                <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+            </a>
+
+
+
+                <span class="filler"></span>
+                <span class="date">2026</span>
+            </div>
+            <div class="info" style="display: flex;">
+                <span class="authors">Hippolyte Verninas, Hadrien Hendrikx, Thomas Moreau</span>
+                <span class="filler"></span>
+                <span class="venue">preprint  <i>Arxiv</i></span>
+            </div>
+
+        </div>
+
+        <input type="checkbox" class="btnCtrl" id="pub80"/>
+        <label class="btn display-status" for="pub80">
+            <i class="fa fa-plus-circle plus"></i>
+            <i class="fa fa-minus-circle minus"></i>
+        </label>
+        <div class="description">
+            <div class="summary">
+                With the growing scale of scientific simulation and infrastructure, part of the burden has shifted from producing scientific data to analyzing and storing it. Compression is a key step to expanding storage capacity, but requires dedicated techniques to enforce user-specified pointwise error bounds that ensure the validity of downstream scientific workflows. To further push the limits of compression, novel learned codecs have been developed, in particular for images and videos, but these methods ...
+            </div>
+            <div class="details">
+                With the growing scale of scientific simulation and infrastructure, part of the burden has shifted from producing scientific data to analyzing and storing it. Compression is a key step to expanding storage capacity, but requires dedicated techniques to enforce user-specified pointwise error bounds that ensure the validity of downstream scientific workflows. To further push the limits of compression, novel learned codecs have been developed, in particular for images and videos, but these methods often optimize for aggregated distortion and fail to meet error bound standards. Moreover, these methods often target fixed field dimensionality, failing to account for many scientific data use cases, or at the expense of large adaptation or retraining costs. In this work, we introduce the Learned Axial TEnsor Compression (LATEC) method, an error-bounded codec with a dimension-agnostic learned predictor based on a GNN architecture. LATEC is pretrained on synthetic 2-D and 4-D fields, and evaluated with and without domain fine-tuning on 13 scientific fields in 3-D to 5-D. Results show that LATEC is consistently competitive with SZ3, achieving an 18.1% average improvement and greater consistency across all domains than other compressors. These results demonstrate that a shared learned predictor can serve as a single error-bounded codec across tensor dimensionalities, competitive with specialized compressors, while retaining pointwise error guarantees.
+            </div>
+        </div>
+    </div>
+
+        
+            
+
+    <div class="publication">
+        <div class="project_item">
+            <div class="info" style="display: flex;">
+            <span class="title">Investigating the effects of the patch size in Time Series Foundation Models </span>
+            <span style="width:2em;"></span>
+
+            <a href="https://arxiv.org/abs/2611.02750">
+                <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+            </a>
+
+
+
+                <span class="filler"></span>
+                <span class="date">2026</span>
+            </div>
+            <div class="info" style="display: flex;">
+                <span class="authors">Jad Yehya, Andrei-Tiberiu Pantea, Aymeric Dieuleveut, Matthieu Kowalski, Thomas Moreau</span>
+                <span class="filler"></span>
+                <span class="venue">preprint  <i>Arxiv</i></span>
+            </div>
+
+        </div>
+
+        <input type="checkbox" class="btnCtrl" id="pub81"/>
+        <label class="btn display-status" for="pub81">
+            <i class="fa fa-plus-circle plus"></i>
+            <i class="fa fa-minus-circle minus"></i>
+        </label>
+        <div class="description">
+            <div class="summary">
+                Patch size is a central design choice in patch-based time-series foundation models, controlling temporal resolution, sequence length, and computational cost. We study how this choice interacts with transformer architecture through a controlled comparison of encoder-only and decoder-only forecasting models trained with the same data mixture and optimization budget. Across 97 GIFT-Eval tasks, encoder-only models consistently benefit from smaller patches, whereas decoder-only performance follows a ...
+            </div>
+            <div class="details">
+                Patch size is a central design choice in patch-based time-series foundation models, controlling temporal resolution, sequence length, and computational cost. We study how this choice interacts with transformer architecture through a controlled comparison of encoder-only and decoder-only forecasting models trained with the same data mixture and optimization budget. Across 97 GIFT-Eval tasks, encoder-only models consistently benefit from smaller patches, whereas decoder-only performance follows a U-shaped trend, with an intermediate patch size performing best in aggregate. Dataset-level results further show that the preferred decoder patch size increases with the forecasting horizon. For encoder-only models, increasing context length improves performance across patch sizes, although the gains diminish beyond a context length of 2048. Finally, training-compute and CPU-latency Pareto analyses reveal complementary regimes: decoder-only models provide efficient low-cost alternatives, while encoder-only models attain the highest overall accuracy. These results show that the choice of patch size and architecture should be made depending on the forecasting horizon and deployment constraints.
+            </div>
+        </div>
+    </div>
+
+        
 
     </div>
 </article>
