@@ -131,7 +131,7 @@ $(function(){
     <div class="publication">
         <div class="project_item">
             <div class="info" style="display: flex;">
-            <span class="title">Unmixing Noise from Hawkes Process to Model Learned Physiological Events </span>
+            <span class="title">UNHaP: Unmixing Noise from Hawkes Processes </span>
             <span style="width:2em;"></span>
 
             <a href="https://proceedings.mlr.press/v258/loison25a.html">
@@ -625,6 +625,47 @@ $(function(){
             </div>
             <div class="details">
                 General anesthesia offers a rare opportunity to observe the human brain under a standardized, controlled perturbation. Yet intraoperative electroencephalography (EEG) is almost always reduced to a single proprietary depth index, collapsing a rich trajectory into one number and discarding how a brain moves between states. Here we ask whether the geometry of that trajectory, not merely the depth it reaches, carries clinically meaningful information. Using similarity-based self-supervised learning on raw, two-electrode frontal EEG, with no labels, we place each recording within a low-dimensional space in which anesthetic depth becomes one readable axis while the shape of a patient's path encodes additional structure. We validate the representation across two cohorts and two acquisition systems totaling more than 1,000 patients. Depth of anesthesia is predicted accurately (BIS mean absolute error = 3.2, R2 = 0.82), and in the sparse-montage setting our compact ( 68k parameter) model remains competitive with EEG foundation models orders of magnitude larger (4M-157M parameters), indicating that matching the representation to the recording dominates raw scale. The learned space organizes age along its own gradient, independent from depth, without supervision. The same space also aligns with interpretable anesthetic signatures like frontal alpha, slow-delta, and burst suppression, linking this data-driven representation to established neurophysiology. On an independent cohort with longitudinal follow-up, the geometry of the early trajectory separates 30- month cognitive and mortality outcomes complementary to age (AUROC 0.86). These results suggest that the path a brain traces through anesthesia is a label-efficient correlate of latent vulnerability, motivating prospective validation.
+            </div>
+        </div>
+    </div>
+
+        
+            
+
+    <div class="publication">
+        <div class="project_item">
+            <div class="info" style="display: flex;">
+            <span class="title">Real-time peri-operative data integration and clinical decision support: an open interoperable platform for patient data </span>
+            <span style="width:2em;"></span>
+
+            <a href="https://doi.org/10.1097/EJA.0000000000002422">
+                <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+            </a>
+
+
+
+                <span class="filler"></span>
+                <span class="date">2026</span>
+            </div>
+            <div class="info" style="display: flex;">
+                <span class="authors">Jona Joachim, Thibaut Chamoux, Jade Perdereau, Valentin Iovène, Thomas Moreau, Jérôme Cartailler, Fabrice Vallée</span>
+                <span class="filler"></span>
+                <span class="venue">In  <i>EJA</i></span>
+            </div>
+
+        </div>
+
+        <input type="checkbox" class="btnCtrl" id="pub83"/>
+        <label class="btn display-status" for="pub83">
+            <i class="fa fa-plus-circle plus"></i>
+            <i class="fa fa-minus-circle minus"></i>
+        </label>
+        <div class="description">
+            <div class="summary">
+                INTRODUCTION Modern intensive care units (ICU) and operating rooms (OR) generate vast quantities of physiological data, yet this information is often underused due to architectural barriers and lack of interoperability, a failure to integrate data from multiple devices. While imaging data has achieved global standardisation, continuous physiological time series remain fragmented and inaccessible for scientific use, limiting multicentric collaboration and the development of robust artificial ...
+            </div>
+            <div class="details">
+                INTRODUCTION Modern intensive care units (ICU) and operating rooms (OR) generate vast quantities of physiological data, yet this information is often underused due to architectural barriers and lack of interoperability, a failure to integrate data from multiple devices. While imaging data has achieved global standardisation, continuous physiological time series remain fragmented and inaccessible for scientific use, limiting multicentric collaboration and the development of robust artificial intelligence (AI) models. METHODS We developed an open, interoperable peri-operative data platform compliant with General Data Protection Regulation. The platform integrates data from multiple sources, including patient monitors, syringe pumps, ventilators, EEG systems, and laboratory values, using Apache Kafka for real-time data streaming and a hybrid long-term storage architecture. Data governance was ensured through on-premise storage, anonymisation protocols, and ethical approvals. RESULTS Since March 2019, the platform has recorded data from 118 915 patients across 77 OR and ICU beds, encompassing waveform and numeric channels. The database includes data from various clinical specialties, such as bowel surgery, otolaryngology, neurosurgery, gynaecology, interventional neuroradiology, and orthopaedics. It encompasses cardiac output monitoring (3458 patients), ventilation data (56 212 patients), advanced ECG analysis (78 091 patients), and EEG recordings (9862 patients). Syringe pump data, collected since February 2023, includes 7096 cases. DISCUSSION The platform demonstrates the feasibility of creating a scalable, vendor-neutral infrastructure for peri-operative data, enabling both real-time clinical applications and long-term research. By adhering to open standards, it supports secure, cross-institutional collaboration while preserving data integrity. However, challenges remain in standardising data quality and expanding data volume to improve model generalisability. CONCLUSIONS This work provides a reproducible blueprint for building interoperable peri-operative data platforms, enabling both real-time clinical decision support and large-scale research. By combining real-time acquisition with durable storage and open standards, the platform transforms fragmented physiological data into a shared resource for precision medicine and clinical equity.
             </div>
         </div>
     </div>
