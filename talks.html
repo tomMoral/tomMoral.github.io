@@ -88,6 +88,10 @@ $(function(){
             </a>
 
 
+            <a href="https://neurips.cc/virtual/2026/loc/paris/137748">
+                <i class="fa fa-video-camera" aria-hidden="true"></i>
+            </a>
+
             <span class="filler"></span>
             <span class="date">09 Dec 2026,</span>
             </div>
@@ -102,10 +106,10 @@ $(function(){
         </label>
         <div class="description">
             <div class="summary">
-                Hands-on tutorial on time series foundation models (TSFMs), with three parts: forecasting, classification with Mantis, and EEG foundation models. The notebooks and code are available on <a href="https://github.com/tomMoral/2026-neurips-tutorial-tsfm">GitHub</a>.
+                Foundation models promise to forecast or classify a new time series without training on it. This hands-on tutorial, given with Ievgen Redko and Théo Gnassounou, looks at when that promise holds. The notebooks are on <a href="https://github.com/tomMoral/2026-neurips-tutorial-tsfm">GitHub</a>.
             </div>
             <div class="details">
-                The first part covers zero-shot forecasting with Chronos, Chronos-2, TimesFM 3, TiRex-2, Timestral, t0 and TabICL on the Paris bike counters: evaluation, autoregressive or direct decoding, patch size, multivariate series, covariates, many sites and long contexts. The second part uses Mantis for time series classification, and the last part applies foundation models to EEG. The notebooks run on Colab.
+                Time series foundation models are pretrained once on large collections of series and then used as is on new data. They now rival models trained for a single task, but they are hard to evaluate and easy to over-trust. This tutorial explains what makes time series different from text or images, and which design choices drive these models. It then puts them to work on three real problems: forecasting bike traffic in Paris, recognizing activities from phone sensors, and decoding EEG. The aim is to give practitioners the tools to judge whether a foundation model helps on their own data.
             </div>
         </div>
     </div>
