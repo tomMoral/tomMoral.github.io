@@ -168,30 +168,35 @@ $(function(){
         <div class="project">
     <div class="project_item">
         <div class="info" style="display: flex; width:88%;">
-        <span class="title">Braindecode </span>
+        <span class="title">BenchOpt </span>
         <span style="width:1em;"></span>
-        <a href="https://github.com/braindecode/braindecode"> <i class="fa fa-github-alt" aria-hidden="true"></i></a>
+        <a href="https://github.com/benchopt/benchopt.git"> <i class="fa fa-github-alt" aria-hidden="true"></i></a>
+        
+        <a href="https://benchopt.github.io/" style="margin-left: .5em;"><i class="fa fa-book" aria-hidden="true"></i></a>
+        
         <span class="filler"></span>
-        <span class="date">Nov 2026</span>
+        <span class="date">Dec 2026</span>
         </div>
         <div class="logo">
             
-            <img src="https://raw.githubusercontent.com/braindecode/braindecode/master/docs/_static/braindecode.svg" style="height: 100%;"/>
+            <img src="https://raw.githubusercontent.com/benchopt/communication_materials/main/posters/images/logo_benchopt.png" style="height: 100%;"/>
             
         </div>
     </div>
 
-    <input type="checkbox" class="btnCtrl" id="proj11"/>
-    <label class="btn display-status" for="proj11">
+    <input type="checkbox" class="btnCtrl" id="proj6"/>
+    <label class="btn display-status" for="proj6">
         <i class="fa fa-plus-circle plus"></i>
         <i class="fa fa-minus-circle minus"></i>
     </label>
     <div class="description">
         <span class="summary">
-            Deep learning toolbox to decode EEG, ECG or MEG signals.
+            Compare AI and optimization methods, fairly and reproducibly.
         </span>
         <div class="details">
-            Braindecode provides data loading, preprocessing, models and training tools to apply deep learning to raw electrophysiological signals.
+            Benchopt turns data, a metric and a few methods into a benchmark. Adding a method or a dataset takes one file, and Benchopt reruns every baseline, caches the results and plots the figures, on a laptop or on a cluster.</br></br>
+</br></br>
+Each method declares its dependencies, tests check every component, and one command installs and reruns the whole comparison. Every method gets the same data and is scored by the same code, with built-in helpers for seeding, repetitions and per-method environments.
         </div>
         
     </div>
